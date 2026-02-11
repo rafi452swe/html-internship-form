@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Akanda Web Solutions</title>
+    </head>
+    <body>
+        <h1>Apply for Web Development Internship</h1>
+        <p>Fill out the form below to apply for our 3-month internship program.</p>
+        <form>
+            <fieldset>
+                <legend>Personal Information</legend>
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            <br>
+            <label for="nser">Usename</label>
+            <input type="text" id="user" name="name" placeholder="Enter your user name" required minlength="4">
+            <br>
+            <label for="mail">Email</label>
+            <input type="email" name="Email" id="mail" placeholder="Enter Your Mail" required>
+            <br>
+            <label for="pass">password</label>
+            <input type="password" name="password" id="pass"  minlength="8" required>
+            <br>
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>Gender</legend>
+            <label ><input type="radio" name="Gender" value="Male">Male</label>
+            <label ><input type="radio" name="Gender" value="Female">Female</label>
+            <label ><input type="radio" name="Gender" value="Others">others</label>
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>Country</legend>
+           
+            <select name="Country" required>
+                <option value="select">Select Your Country</option>
+                <option value="ban">Bangladesh</option>
+                <option value="usa">Usa</option>
+                <option value="ind">India</option>
+            </select>
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>Skills</legend>
+            <label><input type="checkbox" name="Skills" value="Html">HTML</label>
+            <label><input type="checkbox" name="Skills" value="Css">CSS</label>
+            <label><input type="checkbox" name="Skills" value="Java Script">Java Script</label>
+            <label><input type="checkbox" name="Skills" value="Python">Python</label>
+            <label><input type="checkbox" name="Skills" value="C++">C++</label>
+            </fieldset>
+            <br>
+            <fieldset>
+                <legend>Experience Level</legend>
+            <label><input type="radio" name="Level" value="Beginner">Beginner</label>
+            <label><input type="radio" name="Level" value="Intermediate">Intermediate</label>
+            <label><input type="radio" name="Level" value="Advanced">Advanced</label>
+            </fieldset>
+            <br>
+            <label for="Tex">Why do you want to join our internship?</label>
+            <textarea name="Text" maxlength="200" required id="ex"></textarea>
+            <br>
+            <label for="phone">Phone Number</label>
+            <input type="tel" name="number" id="phone" placeholder="01XXXXXXXXX" pattern="[0-9]{11}" required>
+            <br>
+            <button type="submit">Apply Now</button>
+
+
+        </form>
+    </body>
+</html>
